@@ -44,17 +44,6 @@ export default function Portfolio() {
   useEffect(() => {
     setMounted(true)
 
-    console.log("[v0] Personal details loaded:", personalDetails)
-    console.log("[v0] Environment variables check:", {
-      name: process.env.PUBLIC_NAME,
-      email: process.env.PUBLIC_EMAIL,
-      phone: process.env.PUBLIC_PHONE,
-      location: process.env.PUBLIC_LOCATION,
-      github: process.env.PUBLIC_GITHUB,
-      linkedin: process.env.PUBLIC_LINKEDIN,
-      twitter: process.env.PUBLIC_TWITTER,
-    })
-
     const handleScroll = () => {
       const sections = ["home", "about", "skills", "projects", "experience", "contact"]
       const scrollPosition = window.scrollY + 100
